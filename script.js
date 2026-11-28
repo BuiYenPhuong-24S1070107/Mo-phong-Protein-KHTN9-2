@@ -42,7 +42,7 @@ const macroBackgroundImage =
 
 macroBackgroundImage.src =
 
-        "macro-bg.png";
+        "https://raw.githubusercontent.com/BuiYenPhuong76/Mo-phong-Protein-KHTN9-2/main/macro-bg.png";
 /* =========================================================
 
    BIẾN CHUNG
